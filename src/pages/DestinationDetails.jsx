@@ -3,6 +3,7 @@ import { ArrowRight, Heart, ShieldCheck } from '../icons.jsx'
 import { destinations, imageUrl } from '../data/travel.js'
 import DestinationCard from '../components/destination/DestinationCard.jsx'
 import SectionHeading from '../components/common/SectionHeading.jsx'
+import { formatINR } from '../utils/currency.js'
 
 function Details({ saved, onToggle }) {
   const id = useLocation().pathname.split("/").pop();
@@ -17,7 +18,7 @@ function Details({ saved, onToggle }) {
       <div className="detail-head">
         <div>
           <span className="eyebrow">
-            {d.country.toUpperCase()} Â· {d.category.toUpperCase()}
+            {d.country.toUpperCase()} · {d.category.toUpperCase()}
           </span>
           <h1>
             {d.name}
@@ -63,7 +64,7 @@ function Details({ saved, onToggle }) {
           <div className="detail-facts">
             <div>
               <span>BEST TIME TO GO</span>
-              <b>April â€” October</b>
+              <b>April — October</b>
             </div>
             <div>
               <span>IDEAL STAY</span>
@@ -71,14 +72,14 @@ function Details({ saved, onToggle }) {
             </div>
             <div>
               <span>EST. FROM</span>
-              <b>${d.price.toLocaleString()} / person</b>
+              <b>{formatINR(d.price)} / person</b>
             </div>
           </div>
           <h3>Little things worth knowing</h3>
           <ul className="tip-list">
             <li>
               Leave an afternoon open. The best discovery might be the one you
-              didnâ€™t schedule.
+              didn’t schedule.
             </li>
             <li>
               Ask a local where they go for breakfast, then follow that
@@ -90,7 +91,7 @@ function Details({ saved, onToggle }) {
         <aside className="detail-aside">
           <span className="eyebrow">MAKE IT YOURS</span>
           <h3>Somewhere calling?</h3>
-          <p>Weâ€™ll help you turn the idea into a thoughtful journey.</p>
+          <p>We’ll help you turn the idea into a thoughtful journey.</p>
           <Link
             className="button button-dark"
             to={`/plan-trip?destination=${d.id}`}

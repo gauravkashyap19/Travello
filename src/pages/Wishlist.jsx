@@ -12,7 +12,7 @@ function Wishlist({ saved, onToggle }) {
         <h1>
           Your little <em>maybe list.</em>
         </h1>
-        <p>Keep the places youâ€™re dreaming about close.</p>
+        <p>Keep the places you’re dreaming about close.</p>
       </div>
       {items.length ? (
         <div className="destination-grid">
@@ -29,7 +29,7 @@ function Wishlist({ saved, onToggle }) {
         <div className="empty-state">
           <Heart size={30} />
           <h2>A page with potential.</h2>
-          <p>Save a place when it catches your eye. Youâ€™ll find it here.</p>
+          <p>Save a place when it catches your eye. You’ll find it here.</p>
           <Link className="button button-dark" to="/explore">
             Find a place <ArrowRight size={16} />
           </Link>

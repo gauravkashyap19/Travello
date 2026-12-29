@@ -1,6 +1,7 @@
 ﻿import { Link } from 'react-router-dom'
 import { Sparkles, Star } from '../../icons.jsx'
 import { imageUrl } from '../../data/travel.js'
+import { formatINR } from '../../utils/currency.js'
 
 function PackageCard({ pack }) {
   return (
@@ -21,9 +22,9 @@ function PackageCard({ pack }) {
         <p>{pack.place}</p>
         <div className="package-bottom">
           <span>
-            {pack.duration} <i>Â·</i> {pack.detail}
+            {pack.duration} <i>·</i> {pack.detail}
           </span>
-          <b>from ${pack.price.toLocaleString()}</b>
+          <b>from {formatINR(pack.price)}</b>
         </div>
       </div>
     </Link>

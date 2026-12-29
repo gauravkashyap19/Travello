@@ -44,11 +44,11 @@ function Dashboard() {
             plans.map((t) => (
               <article className="dashboard-trip" key={t.id}>
                 <span className="eyebrow">
-                  {t.destination} Â· {t.days} DAYS
+                  {t.destination} · {t.days} DAYS
                 </span>
                 <h3>{t.title}</h3>
                 <p>
-                  {t.activities.join(" Â· ") || "Your ideas are taking shape."}
+                  {t.activities.join(" · ") || "Your ideas are taking shape."}
                 </p>
                 <Link to="/plan-trip">
                   Keep planning <ArrowRight size={14} />

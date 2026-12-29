@@ -33,7 +33,7 @@ function Explore({ saved, onToggle }) {
         <h1>
           Find your <em>somewhere.</em>
         </h1>
-        <p>Considered places for whatever youâ€™re looking for.</p>
+        <p>Considered places for whatever you're looking for.</p>
       </div>
       <div className="explore-toolbar">
         <label className="explore-search">
@@ -43,7 +43,7 @@ function Explore({ saved, onToggle }) {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
-          <kbd>âŒ˜ K</kbd>
+          <kbd>⌘ K</kbd>
         </label>
         <div className="filter-selects">
           <select

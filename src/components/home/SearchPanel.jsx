@@ -48,7 +48,7 @@ function SearchPanel() {
       </label>
       <label className="search-field">
         <span>
-          <Users size={16} /> WHOâ€™S COMING?
+          <Users size={16} /> WHO’S COMING?
         </span>
         <select
           value={travelers}

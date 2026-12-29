@@ -6,7 +6,7 @@ function About() {
   return (
     <main className="page-shell about-page">
       <div className="page-intro">
-        <span className="eyebrow">WEâ€™RE GLAD YOUâ€™RE HERE</span>
+        <span className="eyebrow">WE ARE GLAD YOU ARE HERE</span>
         <h1>
           Travel can change
           <br />
@@ -30,7 +30,7 @@ function About() {
           <p>
             Not a checklist. Not a race to the next landmark. Travello began
             with a simple thought: a good journey brings you closer to the life
-            of a place. The corner cafÃ©, the unplanned conversation, the long
+            of a place. The corner café, the unplanned conversation, the long
             way back.
           </p>
           <p>
@@ -67,7 +67,7 @@ function About() {
       <div className="team-note">
         <span className="eyebrow">A NOTE FROM OUR LITTLE TEAM</span>
         <h2>
-          Weâ€™re travelers first.
+          We are travelers first.
           <br />
           <em>And always learning.</em>
         </h2>

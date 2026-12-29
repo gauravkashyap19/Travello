@@ -2,6 +2,7 @@
 import { ArrowRight, CalendarDays, X } from '../icons.jsx'
 import { destinations, imageUrl } from '../data/travel.js'
 import { readStore } from '../utils/storage.js'
+import { formatINR } from '../utils/currency.js'
 
 function Planner() {
   const [trips, setTrips] = useState(() => readStore("travello-trips", []));
@@ -91,7 +92,7 @@ function Planner() {
             <span>03</span>
             <div>
               <h2>Collect the good bits</h2>
-              <p>Add a few things youâ€™d love to do.</p>
+              <p>Add a few things you’d love to do.</p>
             </div>
           </div>
           <div className="activity-add">
@@ -127,7 +128,7 @@ function Planner() {
           <label className="notes-label">
             A NOTE TO YOURSELF
             <textarea
-              placeholder="A place someone mentioned, a feeling youâ€™re after..."
+              placeholder="A place someone mentioned, a feeling you’re after..."
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
             />
@@ -154,11 +155,10 @@ function Planner() {
             </p>
             <span className="estimate-label">A gentle estimate</span>
             <b className="estimate">
-              $
-              {(
+              {formatINR((
                 (destinations.find((d) => d.name === destination)?.price ||
                   900) * Math.max(1, Math.ceil(days / 5))
-              ).toLocaleString()}{" "}
+              ))}{" "}
               <small>per traveler</small>
             </b>
           </div>
@@ -166,18 +166,18 @@ function Planner() {
       </div>
       {trips.length > 0 && (
         <section className="saved-trips">
-          <span className="eyebrow">THE PLANS YOUâ€™VE STARTED</span>
+          <span className="eyebrow">THE PLANS YOU’VE STARTED</span>
           <h2>Little adventures in the making</h2>
           <div className="trip-list">
             {trips.map((t) => (
               <article key={t.id}>
                 <span className="eyebrow">
-                  {t.destination} Â· {t.days} DAYS
+                  {t.destination} · {t.days} DAYS
                 </span>
                 <h3>{t.title}</h3>
                 <p>
-                  {t.activities.join(" Â· ") || "A little room for discovery"}
-                  {t.notes ? ` â€” ${t.notes}` : ""}
+                  {t.activities.join(" · ") || "A little room for discovery"}
+                  {t.notes ? ` — ${t.notes}` : ""}
                 </p>
                 <button
                   onClick={() => setTrips(trips.filter((x) => x.id !== t.id))}

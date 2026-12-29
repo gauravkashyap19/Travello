@@ -37,7 +37,7 @@ function Home({ saved, onToggle }) {
         <div className="hero-caption">
           <span>01 / 06</span>
           <span>Lake Bled, Slovenia</span>
-          <span>46Â°21â€™N â€” 14Â°06â€™E</span>
+          <span>46°21’N — 14°06’E</span>
         </div>
         <div className="hero-stamp">
           <span>
@@ -87,7 +87,7 @@ function Home({ saved, onToggle }) {
           <p>
             We believe the best trips leave room for the unexpected. Our
             local-minded journeys bring you closer to a place, its people, and
-            the little moments you didnâ€™t plan for.
+            the little moments you didn’t plan for.
           </p>
           <Link className="text-link" to="/about">
             The Travello point of view <ArrowRight size={16} />
@@ -116,18 +116,18 @@ function Home({ saved, onToggle }) {
         </div>
       </section>
       <section className="quote-band">
-        <span className="quote-mark">â€œ</span>
+        <span className="quote-mark">“</span>
         <blockquote>
-          The best souvenirs are the stories you didnâ€™t know you were going to
+          The best souvenirs are the stories you didn’t know you were going to
           collect.
         </blockquote>
-        <span className="quote-byline">â€” A TRAVELLO KIND OF TRAVELER</span>
+        <span className="quote-byline">— A TRAVELLO KIND OF TRAVELER</span>
         <div className="quote-decoration">T</div>
       </section>
       <section className="home-section final-cta">
         <span className="eyebrow">YOUR NEXT CHAPTER IS OUT THERE</span>
         <h2>
-          Letâ€™s make a little
+          Let's make a little
           <br />
           <em>room for wonder.</em>
         </h2>

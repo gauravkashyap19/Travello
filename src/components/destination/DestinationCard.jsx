@@ -1,6 +1,7 @@
 ﻿import { Link } from 'react-router-dom'
 import { Heart, MapPin, Star } from '../../icons.jsx'
 import { imageUrl } from '../../data/travel.js'
+import { formatINR } from '../../utils/currency.js'
 
 function DestinationCard({ destination, saved, onToggle }) {
   return (
@@ -47,7 +48,7 @@ function DestinationCard({ destination, saved, onToggle }) {
       <div className="card-foot">
         <span>{destination.days}</span>
         <span>
-          from <b>${destination.price.toLocaleString()}</b>{" "}
+          from <b>{formatINR(destination.price)}</b>{" "}
           <small>/ person</small>
         </span>
       </div>

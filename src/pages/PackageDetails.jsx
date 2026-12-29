@@ -2,6 +2,7 @@
 import { Link, useLocation } from 'react-router-dom'
 import { ArrowRight, Star } from '../icons.jsx'
 import { packages, imageUrl } from '../data/travel.js'
+import { formatINR } from '../utils/currency.js'
 
 function PackageDetail() {
   const id = useLocation().pathname.split("/").pop();
@@ -18,7 +19,7 @@ function PackageDetail() {
       <div className="detail-head">
         <div>
           <span className="eyebrow">
-            TRAVELLO ORIGINAL Â· {p.duration.toUpperCase()}
+            TRAVELLO ORIGINAL · {p.duration.toUpperCase()}
           </span>
           <h1>
             {p.title}
@@ -26,7 +27,7 @@ function PackageDetail() {
           </h1>
         </div>
         <span className="rating">
-          <Star size={16} fill="currentColor" /> {p.rating} Â· Loved by travelers
+          <Star size={16} fill="currentColor" /> {p.rating} · Loved by travelers
         </span>
       </div>
       <div className="package-detail-hero">
@@ -83,10 +84,10 @@ function PackageDetail() {
         <aside className="detail-aside booking-card">
           <span className="eyebrow">YOUR JOURNEY</span>
           <div className="booking-price">
-            ${p.price.toLocaleString()} <small>/ person</small>
+            {formatINR(p.price)} <small>/ person</small>
           </div>
           <span className="booking-meta">
-            {p.duration} Â· {p.place}
+            {p.duration} · {p.place}
           </span>
           <label className="booking-label">
             Travelers
@@ -102,7 +103,7 @@ function PackageDetail() {
           </label>
           <div className="booking-total">
             <span>Estimated total</span>
-            <b>${(p.price * people).toLocaleString()}</b>
+            <b>{formatINR(p.price * people)}</b>
           </div>
           <button className="button button-dark" onClick={() => setSent(true)}>
             {sent ? "Request received" : "Ask about this journey"}{" "}

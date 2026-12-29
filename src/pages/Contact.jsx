@@ -8,9 +8,9 @@ function Contact() {
       <div className="page-intro">
         <span className="eyebrow">A REAL PERSON, ON THE OTHER SIDE</span>
         <h1>
-          Letâ€™s talk <em>travel.</em>
+          Let’s talk <em>travel.</em>
         </h1>
-        <p>Questions, daydreams, half-formed plans. Weâ€™re listening.</p>
+        <p>Questions, daydreams, half-formed plans. We’re listening.</p>
       </div>
       <div className="contact-layout">
         <form
@@ -29,9 +29,9 @@ function Contact() {
             <input required type="email" placeholder="you@example.com" />
           </label>
           <label>
-            Whatâ€™s on your mind?
+            What’s on your mind?
             <select>
-              <option>A trip Iâ€™m dreaming about</option>
+              <option>A trip I’m dreaming about</option>
               <option>A question about a journey</option>
               <option>Just saying hello</option>
             </select>
@@ -45,7 +45,7 @@ function Contact() {
             />
           </label>
           <button className="button button-dark">
-            {sent ? "Note received â€” thank you" : "Send us a note"}{" "}
+            {sent ? "Note received — thank you" : "Send us a note"}{" "}
             <ArrowRight size={16} />
           </button>
           {sent && (
@@ -64,7 +64,7 @@ function Contact() {
           </h2>
           <p>
             We usually get back within one working day. Our favorite questions
-            are the ones that start with â€œwhat if...â€
+            are the ones that start with “what if...”
           </p>
           <div>
             <span>GENERAL HELLO</span>
@@ -72,7 +72,7 @@ function Contact() {
           </div>
           <div>
             <span>OUR HOURS</span>
-            <b>Monday â€” Friday, 9 to 5</b>
+            <b>Monday — Friday, 9 to 5</b>
           </div>
         </aside>
       </div>

@@ -25,3 +25,5 @@ If the repository name changes, update `base` in `vite.config.js` to `/<reposito
 ## Browser storage
 
 Wishlist, trip plans, and the optional traveler name are saved in `localStorage` on the current device. Contact form feedback is simulated locally; no message is sent to a server.
+
+Displayed mock travel prices are converted to INR using an approximate reference rate of ₹93.48 per USD (29 Dec 2026); they are illustrative and are not live quotes.

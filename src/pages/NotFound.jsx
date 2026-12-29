@@ -12,7 +12,7 @@ function NotFound() {
         <em>the scenic route.</em>
       </h1>
       <p>
-        We couldnâ€™t find where you were headed. Letâ€™s get you somewhere lovely.
+        We couldn’t find where you were headed. Let’s get you somewhere lovely.
       </p>
       <Link className="button button-dark" to="/">
         Back to the beginning <ArrowRight size={16} />

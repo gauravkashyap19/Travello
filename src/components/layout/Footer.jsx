@@ -36,7 +36,7 @@ function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <span>Â© 2025 Travello Travel Co.</span>
+        <span>© 2025 Travello Travel Co.</span>
         <span>Made for the curious, everywhere.</span>
       </div>
     </footer>
